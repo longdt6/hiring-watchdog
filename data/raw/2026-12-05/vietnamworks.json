@@ -1,0 +1,426 @@
+[
+  {
+    "job_id": "2138805",
+    "title": "Technology Engineer (CNC Programmer)",
+    "company": "Công ty TNHH Schoeller-Bleckmann Việt Nam",
+    "company_id": 79963,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Binh Duong",
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "CNC Programming",
+      "3D CAD",
+      "Tooling Design",
+      "Project Management",
+      "Technical Support"
+    ],
+    "industries": [
+      "Mechanic/Machinery/Industrial Equipment"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>13th month salary bonus, performance bonus, seniority bonus, quarterly bonus.</p><p>Allowance on birthday, public holidays.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Premium healthcare insurance.</p><p>Annual health check-up.</p><p>Contribution to Social insurance as regulation.</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>14 days for annual leave</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Company outing trip.</p><p>Annual year-end party.</p>"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "<p>Transportation supported by company bus from QK7 (Hoang Van Thu Park) and Bien Hoa to Binh Duong</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-04T15:53:31+07:00",
+    "url": "https://www.vietnamworks.com/technology-engineer-cnc-programmer-1796374411737768020-2138805-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:44:44.943941"
+  },
+  {
+    "job_id": "2138760",
+    "title": "Developer (Using AI)",
+    "company": "BIP Systems Vietnam Co., Ltd",
+    "company_id": 47350,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Python Django",
+      "Rest Apis",
+      "Api Integration",
+      "Sql",
+      "GIT"
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Competitive Remuneration Package</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Salary review: twice a year</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Developing with various AI tools.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Chance to work on site in Japan depending on job requirements</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 22 giờ trước",
+    "posted_date": "2026-12-04T17:30:21+07:00",
+    "url": "https://www.vietnamworks.com/developer-using-ai-1796380221542941520-2138760-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:44:48.197874"
+  },
+  {
+    "job_id": "2138969",
+    "title": "Chuyên viên Chăm sóc Khách Hàng - (Làm việc tại nước ngoài - Mozambique) - Mức lương từ 2.000 USD NET/tháng",
+    "company": "Viettel Mozambique (Movitel S.A)",
+    "company_id": 305040,
+    "company_size": "1,000-4,999",
+    "salary": {
+      "type": "range",
+      "min": 2000.0,
+      "max": 2000.0,
+      "currency": "USD",
+      "text": "$ 2,000-2,000 /tháng"
+    },
+    "salary_raw": "$ 2,000-2,000 /tháng",
+    "cities": [
+      "International"
+    ],
+    "skills": [
+      "Quản Lý Kpi",
+      "Giám Sát Chất Lượng Dịch Vụ",
+      "Phân Tích Dữ Liệu",
+      "Giải Quyết Vấn Đề",
+      "Quản lý chất lượng dịch vụ"
+    ],
+    "industries": [
+      "Telecommunication"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Mức lương từ 2.000 USD NET/tháng (32.000 USD NET/năm), tương xứng với năng lực và kinh nghiệm làm việc; thưởng tháng lương 13; thưởng Quý, thưởng Năm, thưởng Tết và các dịp lễ.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "Bảo hiểm toàn cầu."
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "Nghỉ phép 35 ngày: phép, nghỉ lễ Tết, Chủ nhật, nghỉ mát, nghỉ khám sức khỏe."
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "Hỗ trợ vé máy bay khứ hồi nghỉ phép năm."
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "Có xe đưa đón từ Nhà công vụ đến Công ty."
+      },
+      {
+        "benefitId": 12,
+        "benefitIconName": "fa-coffee",
+        "benefitName": "Canteen",
+        "benefitNameVI": "Căn-tin",
+        "benefitValue": "Ăn ở miễn phí."
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Hỗ trợ nhà ở.\nXét tăng lương 1 lần/năm theo năng lực và hiệu quả công việc.\nLàm việc trong môi trường chuyên nghiệp, được hỗ trợ phát huy khả năng và phát triển công việc tối đa."
+      }
+    ],
+    "num_recruits": 0,
+    "posted_text": "Đăng 57 phút trước",
+    "posted_date": "2026-12-05T14:47:35+07:00",
+    "url": "https://www.vietnamworks.com/chuyen-vien-cham-soc-khach-hang-lam-viec-tai-nuoc-ngoai-mozambique-muc-luong-tu-2-000-usd-netthang-2138969-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:45:00.697903"
+  },
+  {
+    "job_id": "2138824",
+    "title": "Senior Service Engineer",
+    "company": "Hitachi Energy Vietnam",
+    "company_id": 929,
+    "company_size": "500-999",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Bac Ninh"
+    ],
+    "skills": [
+      "Testing",
+      "Troubleshooting",
+      "Technical Service",
+      "Transformer",
+      "power system"
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Salary will be commensurate with qualifications and experience</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Good chance to study and develop career path stably</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Opportunities to be trained in the professional environment to maximize your potential</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-04T16:33:30+07:00",
+    "url": "https://www.vietnamworks.com/senior-service-engineer-2138824-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:45:27.875094"
+  },
+  {
+    "job_id": "2138809",
+    "title": "Senior Engineer, Pen Solution Vietnam",
+    "company": "Công Ty TNHH Khoa Học Kỹ Thuật Wacom Việt Nam",
+    "company_id": 383860,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Bac Ninh"
+    ],
+    "skills": [
+      "Electrical Engineering",
+      "Electrical Engineer",
+      "LCD Testing",
+      "Electrical Design",
+      "Electrical System"
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>As company policy; 13th salary; Performance Bonus</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Travel to oversea; Premium Health Insurance; Annual Health Check</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 22 giờ trước",
+    "posted_date": "2026-12-04T17:37:17+07:00",
+    "url": "https://www.vietnamworks.com/senior-engineer-pen-solution-vietnam-1796380637570146510-2138809-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:45:27.875110"
+  },
+  {
+    "job_id": "2138836",
+    "title": "Senior Officer, PMO & Business Management (Techcom Insurance)",
+    "company": "Techcombank",
+    "company_id": 36019,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Business Analysis",
+      "Business Management",
+      "Project Management",
+      "Analytical",
+      "AI Solutions"
+    ],
+    "industries": [
+      "Insurance"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Theo quy định công ty</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-04T16:41:46+07:00",
+    "url": "https://www.vietnamworks.com/senior-officer-pmo-business-management-techcom-insurance-1796378454893449658-2138836-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:45:29.052373"
+  },
+  {
+    "job_id": "2138544",
+    "title": "Trưởng Nhóm Kiểm Toán (Audit Team Leader)",
+    "company": "Công Ty TNHH Kiểm Toán Immanuel",
+    "company_id": 58013,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Kế Toán Báo Cáo",
+      "Thủ Tục Kế Toán",
+      "Lập Quy Trình Kế Toán",
+      "Kiểm Soát Hồ Sơ Thanh Toán",
+      "Kiểm Toán"
+    ],
+    "industries": [
+      "Accounting/Auditing"
+    ],
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng lễ Tết hàng năm theo quy chế của công ty</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Đóng BHXH sau 2 tháng thử việc</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Tham gia học tập và đào tạo theo chương trình đào tạo của công ty</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Mức lương: Thỏa thuận tùy theo năng lực và mong muốn cụ thể khi phỏng vấn</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 22 giờ trước",
+    "posted_date": "2026-12-04T17:20:22+07:00",
+    "url": "https://www.vietnamworks.com/truong-nhom-kiem-toan-audit-team-leader-1796380012190249560-2138544-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-05T08:45:43.621401"
+  }
+]
