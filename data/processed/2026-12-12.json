@@ -1,0 +1,121 @@
+[
+  {
+    "job_id": "vietnamworks:2141681",
+    "title": "Software Design Engineer / Leader I HANOI",
+    "company": "Navigos Search's Client",
+    "company_normalized": "Navigos Search's Client",
+    "salary": {
+      "type": "range",
+      "min": 1500.0,
+      "max": 4000.0,
+      "currency": "USD",
+      "text": "$ 1,500-4,000 /tháng"
+    },
+    "cities": [],
+    "skills": [
+      "C/C++",
+      "Software Architecture Design",
+      "Software Testing",
+      "Software Development",
+      "Collaboration"
+    ],
+    "posted_date": "2026-12-12T09:21:05+07:00",
+    "url": "https://www.vietnamworks.com/software-design-engineer-leader-i-hanoi-1797042065169702576-2141681-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-12T15:19:16.996235",
+    "company_id": 192082,
+    "company_size": "500-999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "Competitive salary and performance-based bonuses."
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "Health insurance and other employee benefits."
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "Opportunities for professional development and career advancement."
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Dynamic and supportive work environment.\nWork-life balance with flexible working hours."
+      }
+    ],
+    "industries": [
+      "Labor Supply"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "$ 1,500-4,000 /tháng",
+    "posted_text": "Đăng 12 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2141725",
+    "title": "Software Development, Senior Engineer (Machine Automation)",
+    "company": "Navigos Search",
+    "company_normalized": "Navigos Search",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Labview Programming",
+      "Machine Control",
+      "Industrial Communication Protocols (Uart- Tcp/Ip- Ethercat)",
+      "Machine Control Software Development And Commissioning"
+    ],
+    "posted_date": "2026-12-12T20:15:01+07:00",
+    "url": "https://www.vietnamworks.com/software-development-senior-engineer-machine-automation-2141725-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-12T15:19:16.996251",
+    "company_id": 192082,
+    "company_size": "100-499",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "13th monthly salary, Performance Bonus"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "Healthcare Plan and Insurance package"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Professional FDI working environment"
+      }
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 2 giờ trước"
+  }
+]
