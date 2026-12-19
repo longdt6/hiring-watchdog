@@ -1,0 +1,599 @@
+[
+  {
+    "job_id": "2130225",
+    "title": "Kỹ sư Thiết kế Kết cấu (Thép/Dân Dụng)",
+    "company": "Công Ty Cổ Phần Vinhomes",
+    "company_id": 221166,
+    "company_size": "5,000-9,999",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Thiết Kế Kết Cấu Thép",
+      "Thiết Kế Kết Cấu Bê Tông",
+      "Triển Khai Bản Vẽ"
+    ],
+    "industries": [
+      "Construction Engineering/Infrastructure"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương, thưởng cạnh tranh, hấp dẫn - Được hỗ trợ ăn ca, thưởng lễ tết; - Khám sức khỏe định kỳ, team building hằng năm; - Được hưởng ưu đãi khi sử dụng các dịch vụ cao cấp thuộc tập đoàn Vingroup.</p>"
+      }
+    ],
+    "num_recruits": 5,
+    "posted_text": "Đăng lại 19 giờ trước",
+    "posted_date": "2026-12-18T17:26:06+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-thiet-ke-ket-cau-thepdan-dung-2130225-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:14.646472"
+  },
+  {
+    "job_id": "2143976",
+    "title": "Chuyên gia DevOps - Expert, AI DevOps (AI Orchestration Platform)",
+    "company": "GELEXIMCO GROUP",
+    "company_id": 222265,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "CI/CD",
+      "DevOps",
+      "Vận Hành Hệ Thống",
+      "PostgreSQL",
+      "Vector Databases"
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Theo quy định công ty</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-18T13:53:24+07:00",
+    "url": "https://www.vietnamworks.com/chuyen-gia-devops-expert-ai-devops-ai-orchestration-platform-1797576804000279781-2143976-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:30.015302"
+  },
+  {
+    "job_id": "2144020",
+    "title": "Senior DevOps Engineer",
+    "company": "METACREW COMPANY LIMITED",
+    "company_id": 374085,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Microsoft Azure",
+      "Kubernetes",
+      "Terraform",
+      "Ci/Cd Methodologies",
+      "Troubleshooting"
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>13th-month salary</p><p>Performance bonus</p><p>Holiday bonus</p><p>Birthday bonus</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Full Social, Health, and Unemployment Insurance (SHUI) per Vietnamese Law</p><p>Premium annual health check-up</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Annual leave per Vietnamese Labor Law</p><p>2 additional company holidays (Mid-Autumn Festival, Christmas)</p><p>90-minute monthly menstrual leave for female employees</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Real, daily experience working with agentic AI — career capital you cannot get elsewhere</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Premium retreats at 5-star destinations (company trip, outings)</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Monthly team activity allowance</p><p>Sports and bonding activity sponsorship budget</p><p>Regular happy hour events</p><p>Monthly employee birthday celebrations</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Lunch allowance</p><p>Claude and Gemini provided via company account</p><p>Early access to TalkX (our AI assistant messenger launching soon)</p><p>Global exposure: collaborate with teams in Korea, USA, and Vietnam</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 20 giờ trước",
+    "posted_date": "2026-12-18T15:58:45+07:00",
+    "url": "https://www.vietnamworks.com/senior-devops-engineer-1797584325273016436-2144020-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:33.181050"
+  },
+  {
+    "job_id": "2143967",
+    "title": "Chuyên Gia Kiến Trúc Giải Pháp AI - Expert, AI Solution Architect (AI Orchestration Platform)",
+    "company": "GELEXIMCO GROUP",
+    "company_id": 222265,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Java Spring Boot",
+      "DevSecOps",
+      "Solution Architecture",
+      "API Gateway",
+      "Data Governance"
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Theo quy định công ty</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-18T13:36:06+07:00",
+    "url": "https://www.vietnamworks.com/chuyen-gia-kien-truc-giai-phap-ai-expert-ai-solution-architect-ai-orchestration-platform-1797575766001498530-2143967-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:40.731084"
+  },
+  {
+    "job_id": "2143968",
+    "title": "Chuyên Gia Phát Triển Ứng Dụng AI - Expert, AI Application Development (AI Orchestration Platform)",
+    "company": "GELEXIMCO GROUP",
+    "company_id": 222265,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "GenAI",
+      "Python",
+      "Prompt Engineering",
+      "RESTful API",
+      "Agile"
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Theo quy định công ty</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-18T13:39:46+07:00",
+    "url": "https://www.vietnamworks.com/chuyen-gia-phat-trien-ung-dung-ai-expert-ai-application-development-ai-orchestration-platform-1797575986717211656-2143968-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:41.903242"
+  },
+  {
+    "job_id": "2143961",
+    "title": "Chuyên Gia Phát Triển Sản Phẩm AI - Expert, AI Product Owner (AI Orchestration Platform)",
+    "company": "GELEXIMCO GROUP",
+    "company_id": 222265,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Kiến Trúc Ai Orchestration Và Multi-Agent",
+      "Mlops/Llmops, Ai Evals Và Ai Governance",
+      "Phát Triển Sản Phẩm",
+      "Kiến Trúc Tích Hợp Api/Cloud Và Dữ Liệu Doanh Nghiệp",
+      "Ai Governance"
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Theo quy định công ty</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 23 giờ trước",
+    "posted_date": "2026-12-18T13:27:40+07:00",
+    "url": "https://www.vietnamworks.com/chuyen-gia-phat-trien-san-pham-ai-expert-ai-product-owner-ai-orchestration-platform-1797575324519511668-2143961-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:43.034466"
+  },
+  {
+    "job_id": "2144190",
+    "title": "Giám Sát Ống",
+    "company": "CÔNG TY TNHH DỊCH VỤ KỸ THUẬT DẦU KHÍ KIM NGỌC",
+    "company_id": 425054,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ba Ria - Vung Tau",
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Giám Sát Piping",
+      "Đọc Hiểu Bản Vẽ Kỹ Thuật",
+      "Lắp Đặt Và Testing Đường Ống",
+      "Tiêu Chuẩn Piping",
+      "Xây Dựng"
+    ],
+    "industries": [
+      "Mining/Oil and Gas"
+    ],
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng các dịp Lễ, Tết và lương tháng 13 theo chính sách của công ty.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Hưởng đầy đủ quyền lợi và được đóng bảo hiểm theo Bộ luật Lao động.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Được đào tạo nâng cao nghiệp vụ.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Được làm việc trong môi trường chuyên nghiệp, năng động và hiệu quả.</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 19 giờ trước",
+    "posted_date": "2026-12-18T17:32:52+07:00",
+    "url": "https://www.vietnamworks.com/giam-sat-ong-1797589972808533117-2144190-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:57.084383"
+  },
+  {
+    "job_id": "2144143",
+    "title": "Phụ Trách Môi Trường",
+    "company": "VIETNAM FOOD JOINT STOCK COMPANY",
+    "company_id": 422714,
+    "company_size": "",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Ca Mau"
+    ],
+    "skills": [
+      "Hệ Thống Nước Thải",
+      "Giám Sát Môi Trường",
+      "Đánh Giá Rủi Ro",
+      "An toàn lao động",
+      "Tuân Thủ Pháp Luật Môi Trường"
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng Lễ, Tết</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Hưởng chế độ theo quy định của nhà nước</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Nghỉ phép năm</p>"
+      },
+      {
+        "benefitId": 12,
+        "benefitIconName": "fa-coffee",
+        "benefitName": "Canteen",
+        "benefitNameVI": "Căn-tin",
+        "benefitValue": "<p>Có căn-tin</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 20 giờ trước",
+    "posted_date": "2026-12-18T16:37:32+07:00",
+    "url": "https://www.vietnamworks.com/phu-trach-moi-truong-1797586652777733654-2144143-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:54:57.084409"
+  },
+  {
+    "job_id": "2144059",
+    "title": "EHS Supervisor",
+    "company": "Công Ty TNHH VLXD Saint Gobain Bắc Việt Nam",
+    "company_id": 34148,
+    "company_size": "100-499",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "salary_raw": "Thương lượng",
+    "cities": [
+      "Hai Phong"
+    ],
+    "skills": [
+      "HSE Management",
+      "An Toàn Lao Động",
+      "Môi Trường",
+      "Đánh Giá Rủi Ro EHS",
+      "HSE Operating System"
+    ],
+    "industries": [
+      "Building Materials"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "Health Insurance Packages for Employees and Direct Family Members"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "Designed Personal Training and Career Development"
+      },
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "Unique Employee Total Rewards"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 21 giờ trước",
+    "posted_date": "2026-12-18T15:24:33+07:00",
+    "url": "https://www.vietnamworks.com/ehs-supervisor-1797582273741098157-2144059-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:55:12.954049"
+  },
+  {
+    "job_id": "2144060",
+    "title": "Kỹ Sư Thiết Kế Công Nghệ Môi Trường Xử Lý Nước Thải, Khí Thải",
+    "company": "Công ty Cổ Phần Natural Star Vina",
+    "company_id": 376181,
+    "company_size": "",
+    "salary": {
+      "type": "range",
+      "min": 25000000.0,
+      "max": 35000000.0,
+      "currency": "VND",
+      "text": "25tr-35tr ₫/tháng"
+    },
+    "salary_raw": "25tr-35tr ₫/tháng",
+    "cities": [
+      "Bac Ninh",
+      "Bac Giang"
+    ],
+    "skills": [
+      "Autocad",
+      "Công Trình Xử Lý Nước Thải",
+      "Xử Lý Khí Thải",
+      "Thiết Kế Hệ Thống",
+      "Giải Quyết Vấn Đề"
+    ],
+    "industries": [
+      "Environment/Waste Services"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng tháng lương 13…, thưởng các ngày lễ tết.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>BHXH và các chế độ phúc lợi theo quy định.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Phụ cấp công tác phí đầy đủ.</p>"
+      },
+      {
+        "benefitId": 12,
+        "benefitIconName": "fa-coffee",
+        "benefitName": "Canteen",
+        "benefitNameVI": "Căn-tin",
+        "benefitValue": "<p>Phụ cấp ăn ca: 25.000 VNĐ/ngày.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Thu nhập: Lương 25 - 35 triệu VNĐ/tháng.</p><p>Cơ hội cọ xát trực tiếp với các dự án tổng thầu, thiết bị máy móc đa dạng và hệ thống tự động hóa công nghiệp phức tạp.</p><p>Xét tăng lương 2 lần 1 năm.</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 19 giờ trước",
+    "posted_date": "2026-12-18T17:14:05+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-thiet-ke-cong-nghe-moi-truong-xu-ly-nuoc-thai-khi-thai-1797589248704772106-2144060-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:55:14.532601"
+  },
+  {
+    "job_id": "2144064",
+    "title": "Kế Toán Thanh Toán Công Trình",
+    "company": "Công ty cổ phần đầu tư và xây lắp Phú Thái",
+    "company_id": 426141,
+    "company_size": "",
+    "salary": {
+      "type": "range",
+      "min": 10000000.0,
+      "max": 13000000.0,
+      "currency": "VND",
+      "text": "10tr-13tr ₫/tháng"
+    },
+    "salary_raw": "10tr-13tr ₫/tháng",
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Nghiệp Vụ Kế Toán",
+      "Quản Lý Công Nợ",
+      "Theo Dõi Thu Chi Nội Bộ",
+      "Kế Toán Thanh Toán",
+      "Lập Hồ Sơ Thanh Toán"
+    ],
+    "industries": [
+      "Construction Engineering/Infrastructure"
+    ],
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thu nhập chính thức: 10 – 13 triệu VNĐ/tháng + thưởng theo doanh thu quyết toán công trình.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Được hướng dẫn và tham gia đầy đủ các chế độ BHXH, BHYT, BHTN theo quy định của Nhà nước.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Thưởng các dịp lễ, Tết và ngày thành lập công ty.</p>"
+      }
+    ],
+    "num_recruits": 1,
+    "posted_text": "Đăng 21 giờ trước",
+    "posted_date": "2026-12-18T15:28:25+07:00",
+    "url": "https://www.vietnamworks.com/ke-toan-thanh-toan-cong-trinh-1797582505404338794-2144064-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-19T05:55:17.518574"
+  }
+]
