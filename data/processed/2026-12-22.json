@@ -1,0 +1,1534 @@
+[
+  {
+    "job_id": "vietnamworks:2144596",
+    "title": "Kế Toán",
+    "company": "CÔNG TY CỔ PHẦN KỸ THUẬT DEC",
+    "company_normalized": "CÔNG TY CỔ PHẦN KỸ THUẬT DEC",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Nghiệp Vụ Kế Toán",
+      "Phần mềm kế toán Misa",
+      "Theo Dõi Công Nợ",
+      "Theo Dõi Chi Phí",
+      "Lập Báo Cáo Quản Trị"
+    ],
+    "posted_date": "2026-12-22T13:47:16+07:00",
+    "url": "https://www.vietnamworks.com/ke-toan-1797922036399410079-2144596-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:16:46.179022",
+    "company_id": 426869,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương tháng 13, thưởng lễ, thưởng dự án.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Được hỗ trợ các chế độ bảo hiểm lao động theo quy định.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Du lịch ít nhất 1 lần/năm.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Team building ít nhất 1 lần/năm.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Năng lực chuyên môn cao được xem xét vào vị trí Quản lý cao hơn.</p>"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 2,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 29 phút trước"
+  },
+  {
+    "job_id": "vietnamworks:2133673",
+    "title": "Kỹ Sư Thiết Kế Cơ Khí - Máy Tự Động",
+    "company": "Công Ty Cổ Phần Thiết Bị Và Giải Pháp Cơ Khí AUTOMECH",
+    "company_normalized": "Công Ty Cổ Phần Thiết Bị Và Giải Pháp Cơ Khí AUTOMECH",
+    "salary": {
+      "type": "range",
+      "min": 15000000.0,
+      "max": 20000000.0,
+      "currency": "VND",
+      "text": "15tr-20tr ₫/tháng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Thiết Kế Công Trình",
+      "Cơ Khí Chế Tạo Máy",
+      "Phần Mềm Thiết Kế 3D",
+      "AutoCAD",
+      "Tiếng Anh"
+    ],
+    "posted_date": "2026-12-22T10:34:52+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-thiet-ke-co-khi-may-tu-dong--2133673-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:16:46.179050",
+    "company_id": 346642,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thu nhập từ 15 ~ 20tr ( bao gồm lương, phụ cấp, thưởng)</p><p><br></p><p>Review lương định kỳ hàng năm hoặc xét tăng lương bất kỳ thời điểm nào khi có đề xuất &amp;amp; ghi nhận đóng góp.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Tham gia BHXH, BHYT theo mức lương cơ bản.</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Nghỉ Lễ Tết, nghỉ phép, nghỉ sinh nhật nguyên lương, thưởng sinh nhật 1.000.000 đồng.</p>"
+      },
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "<p>Công ty trang bị máy tính để phục vụ công việc.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Team building, Du lịch tối thiểu 2 lần/năm</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Du lịch, nghỉ mát 5 sao định kỳ, câu lạc bộ bóng đá, pickleball, cầu lông, hoạt động tập thể sôi nổi.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Thời gian làm việc: 8h00 – 17h00, từ thứ 2 đến thứ 6 và 2 thứ 7/tháng.</p><p>Môi trường làm việc thoải mái, năng động.</p>"
+      }
+    ],
+    "industries": [
+      "Mechanic/Machinery/Industrial Equipment"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "15tr-20tr ₫/tháng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144737",
+    "title": "Product Owner (Finance)",
+    "company": "One Mount",
+    "company_normalized": "One Mount",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "product owner",
+      "Quản Lý Tiến Độ Dự Án",
+      "SAP FICO",
+      "Finance System",
+      "Stakeholder management"
+    ],
+    "posted_date": "2026-12-22T11:46:59+07:00",
+    "url": "https://www.vietnamworks.com/product-owner-finance-1797914819611702012-2144737-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:16:47.701364",
+    "company_id": 321984,
+    "company_size": "1,000-4,999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "Premium Healthcare Program"
+      },
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "Annual leave: 15 days/year and Other leaves/public holidays"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "Providing customized training courses according to business needs and upon your request"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144711",
+    "title": "Phó Phòng Marketing",
+    "company": "Công ty CP Bia & NGK Hạ Long",
+    "company_normalized": "Công ty CP Bia & NGK Hạ Long",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Quang Ninh",
+      "Ha Noi"
+    ],
+    "skills": [
+      "Marketing & Brand Building",
+      "Management"
+    ],
+    "posted_date": "2026-12-22T10:38:29+07:00",
+    "url": "https://www.vietnamworks.com/pho-phong-marketing-1797910709381928287-2144711-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:16:49.193953",
+    "company_id": 366778,
+    "company_size": "500-999",
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "<p>Cấp thiết bị, VPP làm việc</p>"
+      },
+      {
+        "benefitId": 8,
+        "benefitIconName": "fa-mobile",
+        "benefitName": "Mobile",
+        "benefitNameVI": "Điện thoại",
+        "benefitValue": "<p>Trợ cấp điện thoại</p>"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "<p>Trợ cấp đi lại</p>"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144768",
+    "title": "IT Security Engineer",
+    "company": "Nghi Son Refinery And Petrochemical LLC – Vietnam",
+    "company_normalized": "Nghi Son Refinery And Petrochemical LLC – Vietnam",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi",
+      "Thanh Hoa"
+    ],
+    "skills": [
+      "IT Security",
+      "Penetration Testing",
+      "Vulnerability Assessment",
+      "Red Teaming",
+      "Cybersecurity"
+    ],
+    "posted_date": "2026-12-22T13:26:58+07:00",
+    "url": "https://www.vietnamworks.com/it-security-engineer-1797920818943483054-2144768-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:16:58.968757",
+    "company_id": 251093,
+    "company_size": "1,000-4,999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Comprehensive health insurance coverage for employees and their children under 18 years old.</p>"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "<p>If based in Thanh Hoa:</p>Daily transport from accommodation or Thanh Hoa/Nghe An City to/from the refinery.Weekend round-trip transport between Thanh Hoa/Nghe An and Hanoi"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Company-provided accommodation in Thanh Hoa as per the current policy.</p>"
+      }
+    ],
+    "industries": [
+      "Mining/Oil and Gas"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 50 phút trước"
+  },
+  {
+    "job_id": "vietnamworks:2144450",
+    "title": "Manufacturing Engineer II",
+    "company": "Công Ty Trách Nhiệm Hữu Hạn Meggitt (Việt Nam)",
+    "company_normalized": "Công Ty Trách Nhiệm Hữu Hạn Meggitt (Việt Nam)",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Dong Nai",
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Root Cause Analysis",
+      "SolidWorks",
+      "Lean Six Sigma",
+      "PFMEA",
+      "8D"
+    ],
+    "posted_date": "2026-12-22T10:00:11+07:00",
+    "url": "https://www.vietnamworks.com/manufacturing-engineer-ii-1797908411163614125-2144450-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:16:58.968775",
+    "company_id": 10903,
+    "company_size": "500-999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Theo quy định công ty</p>"
+      }
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144597",
+    "title": "Tender Engineer/ Kỹ Sư Triển Khai Hạ Tầng CNTT",
+    "company": "CÔNG TY CỔ PHẦN KỸ THUẬT DEC",
+    "company_normalized": "CÔNG TY CỔ PHẦN KỸ THUẬT DEC",
+    "salary": {
+      "type": "range",
+      "min": 8000000.0,
+      "max": 20000000.0,
+      "currency": "VND",
+      "text": "8tr-20tr ₫/tháng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Hồ Sơ Đấu Thầu",
+      "Triển Khai Hạ Tầng",
+      "Tư Vấn Giải Pháp Kỹ Thuật",
+      "Quản Lý Hệ Thống Hạ Tầng",
+      "Data Center Management"
+    ],
+    "posted_date": "2026-12-22T13:46:02+07:00",
+    "url": "https://www.vietnamworks.com/tender-engineer-ky-su-trien-khai-ha-tang-cntt-1797921962184872436-2144597-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:00.729348",
+    "company_id": 426869,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng dự án, thưởng thầu thành công, thưởng lễ Tết và thưởng tháng 13 (theo kết quả kinh doanh).</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Đóng BHXH, BHYT, BHTN đầy đủ theo quy định; khám sức khỏe định kỳ.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Được tài trợ đào tạo và thi chứng chỉ quốc tế từ các hãng như Cisco, VMware, Fortinet…</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Du lịch hằng năm.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Team building.</p>"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "<p>Phụ cấp công tác.</p>"
+      },
+      {
+        "benefitId": 12,
+        "benefitIconName": "fa-coffee",
+        "benefitName": "Canteen",
+        "benefitNameVI": "Căn-tin",
+        "benefitValue": "<p>Phụ cấp ăn trưa.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Tham gia các dự án lớn, môi trường chuyên nghiệp, lộ trình thăng tiến rõ ràng (Senior Engineer, Pre-sales, Project Manager…).</p>"
+      }
+    ],
+    "industries": [
+      "IT System & Devices"
+    ],
+    "num_recruits": 3,
+    "salary_raw": "8tr-20tr ₫/tháng",
+    "posted_text": "Đăng 30 phút trước"
+  },
+  {
+    "job_id": "vietnamworks:2130431",
+    "title": "C++ Engineer (Hmi,Qt - Embedded)",
+    "company": "HCL Vietnam Company Limited",
+    "company_normalized": "HCL Vietnam",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Embedded",
+      "HMI",
+      "C++ Development"
+    ],
+    "posted_date": "2026-12-22T10:35:48+07:00",
+    "url": "https://www.vietnamworks.com/c-plus-plus-engineer-hmi-qt-embedded-1797909562743938168-2130431-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:00.729372",
+    "company_id": 320733,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Social insurances plan based on full salary + 13th month salary + Performance bonus</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Free medical insurances for employees and their family</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>18 paid leaves per year + Meal allowances</p>"
+      }
+    ],
+    "industries": [
+      "Others"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144729",
+    "title": "Production Engineering Manager (PEM)",
+    "company": "Wendelbo SEA JSC",
+    "company_normalized": "Wendelbo SEA",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Production Engineering",
+      "Manufacturing Processes",
+      "Mass Production Control",
+      "Product Costing",
+      "PQS"
+    ],
+    "posted_date": "2026-12-22T13:33:32+07:00",
+    "url": "https://www.vietnamworks.com/production-engineering-manager-pem-1797921212294162685-2144729-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:04.284723",
+    "company_id": 214152,
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Attractive bonus</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Full insurance. Health care</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Professional training</p>"
+      },
+      {
+        "benefitId": 5,
+        "benefitIconName": "fa-trophy",
+        "benefitName": "Awards",
+        "benefitNameVI": "Giải thưởng",
+        "benefitValue": "<p>Annual salary review</p>"
+      },
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "<p>Laptop provided</p>"
+      }
+    ],
+    "industries": [
+      "Furniture/Wood"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144627",
+    "title": "Chinese Interpreter and Translator",
+    "company": "Công Ty TNHH Công Nghệ Huawei Việt Nam",
+    "company_normalized": "Công Ty TNHH Công Nghệ Huawei Việt Nam",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Network Configuration",
+      "Windows System Administration",
+      "Computer Hardware Troubleshooting",
+      "It Infrastructure Management",
+      "communication"
+    ],
+    "posted_date": "2026-12-21T20:17:27+07:00",
+    "url": "https://www.vietnamworks.com/chinese-interpreter-and-translator-2144627-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:06.016215",
+    "company_id": 955,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "Competitive salary plus unlimited bonus potential."
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "The company provides full insurance benefits, including 24/24 accident insurance and health care insurance for employees."
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "Online and onsite training in China (Shenzhen), Malaysia, Thailand, etc."
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "Cultural and sports activities are organized periodically, with attention to employees’ health and life."
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Full salary during the 2-month probation period.\nBroad career development opportunities, including the chance to become a Team Leader or Manager.\nProfessional multinational working environment and good career development opportunities."
+      }
+    ],
+    "industries": [
+      "Telecommunication"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 17 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2131806",
+    "title": "Data Governance Manager",
+    "company": "Công Ty Cổ Phần Chứng Khoán SSI",
+    "company_normalized": "Công Ty Cổ Phần Chứng Khoán SSI",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Data Management",
+      "Open Lakehouse (Trino- Iceberg/Delta)",
+      "Access Control (Rbac/Abac- Masking)",
+      "Data Quality Assurance",
+      "Data governance"
+    ],
+    "posted_date": "2026-12-22T11:57:00+07:00",
+    "url": "https://www.vietnamworks.com/data-governance-manager-1794820802713547858-2131806-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:09.360768",
+    "company_id": 17942,
+    "company_size": "1,000-4,999",
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "Lương, thưởng cạnh tranh tương xứng với năng lực và kinh nghiệm làm việc."
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "Được tham gia các chương trình đào tạo của Công ty."
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Làm việc trong môi trường chuyên nghiệp, năng động"
+      }
+    ],
+    "industries": [
+      "Securities"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng lại 2 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2144599",
+    "title": "Admin",
+    "company": "CÔNG TY CỔ PHẦN KỸ THUẬT DEC",
+    "company_normalized": "CÔNG TY CỔ PHẦN KỸ THUẬT DEC",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Quản Lý Dự Án",
+      "Viết Nội Dung Quảng Cáo",
+      "Xử Lý Chứng Từ",
+      "Quản Lý Hành Chính",
+      "Administrative Management"
+    ],
+    "posted_date": "2026-12-22T13:43:07+07:00",
+    "url": "https://www.vietnamworks.com/admin-1797921787267233577-2144599-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:10.883156",
+    "company_id": 426869,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương tháng 13, thưởng lễ và thưởng dự án.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Được hưởng đầy đủ các chế độ theo quy định của Luật Lao động, bao gồm BHXH và BHYT.</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Được nghỉ lễ, Tết và nghỉ phép năm theo quy định của Luật Lao động.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Du lịch ít nhất 1 lần/năm.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Team building ít nhất 1 lần/năm.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Môi trường làm việc thân thiện, năng động và công bằng.</p>"
+      }
+    ],
+    "industries": [
+      "IT System & Devices"
+    ],
+    "num_recruits": 5,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 34 phút trước"
+  },
+  {
+    "job_id": "vietnamworks:2144747",
+    "title": "Cloud and Infrastructure Consultant in HCMC Office",
+    "company": "Ernst & Young Vietnam Limited (EY Vietnam)",
+    "company_normalized": "Ernst & Young Vietnam Limited (EY Vietnam)",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "AWS",
+      "MS Azure",
+      "Oracle Cloud",
+      "Databricks",
+      "Snowflake"
+    ],
+    "posted_date": "2026-12-22T12:03:50+07:00",
+    "url": "https://www.vietnamworks.com/cloud-and-infrastructure-consultant-in-hcmc-office-1797915830156221681-2144747-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:17.435422",
+    "company_id": 111997,
+    "company_size": "1,000-4,999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "Negotiable & attractive salary"
+      },
+      {
+        "benefitId": 5,
+        "benefitIconName": "fa-trophy",
+        "benefitName": "Awards",
+        "benefitNameVI": "Giải thưởng",
+        "benefitValue": "Professional, dynamic working environment"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Clear career path and promotion opportunities. Education Sponsorship and Oversea Travel"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 2 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2144487",
+    "title": "Trưởng Nhóm Affiliate Marketing",
+    "company": "CELLPHONES - HỆ THỐNG BÁN LẺ ĐIỆN THOẠI DI ĐỘNG, LAPTOP VÀ CÁC SẢN PHẨM CÔNG NGHỆ TOÀN QUỐC",
+    "company_normalized": "CELLPHONES - HỆ THỐNG BÁN LẺ ĐIỆN THOẠI DI ĐỘNG, LAPTOP VÀ CÁC SẢN PHẨM CÔNG NGHỆ TOÀN QUỐC",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Google Sheets",
+      "Affiliate Marketing",
+      "Data Analysis",
+      "Quản Lý Publisher Network",
+      "Campaign Marketing"
+    ],
+    "posted_date": "2026-12-21T15:54:07+07:00",
+    "url": "https://www.vietnamworks.com/truong-nhom-affiliate-marketing-1797843247934609791-2144487-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:24.095820",
+    "company_id": 211148,
+    "company_size": "1,000-4,999",
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng năm từ 1,5–5 tháng thu nhập.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Bảo hiểm sức khỏe cá nhân; hưởng đầy đủ chính sách theo quy định, bao gồm BHXH, BHYT và các phúc lợi khác theo luật Lao động.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Được nghiên cứu, đào tạo và làm việc với các công nghệ/hệ thống tiên tiến; công ty tạo điều kiện và hỗ trợ tham gia các khóa đào tạo, phát triển năng lực.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Tham gia các hoạt động thiện nguyện cùng công ty và các tổ chức thiện nguyện khác; tham gia câu lạc bộ thể thao như bóng đá, cầu lông và chạy bộ.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>•\tLàm việc và phát triển tại một trong những hệ thống thuộc Top hệ thống bán lẻ công nghệ.\n•\tMôi trường trẻ trung, năng động, coi trọng năng lực và khả năng sáng tạo với nhiều dự án đa dạng</p>"
+      }
+    ],
+    "industries": [
+      "Retail/Wholesale Trading"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 22 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2144661",
+    "title": "AI Engineer (Claude AI Specialist)",
+    "company": "New World Fashion Group",
+    "company_normalized": "New World Fashion",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Hai Phong"
+    ],
+    "skills": [
+      "Prompt Engineering",
+      "Python",
+      "AI Agent",
+      "Typescript",
+      "RESTful API"
+    ],
+    "posted_date": "2026-12-22T09:41:02+07:00",
+    "url": "https://www.vietnamworks.com/ai-engineer-claude-ai-specialist-1797907289783055736-2144661-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:27.453742",
+    "company_id": 226029,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Thu nhập thỏa thuận theo năng lực và kinh nghiệm.</p><p>Cơ hội trực tiếp nghiên cứu và xây dựng hệ thống AI cho doanh nghiệp.</p><p>Được chủ động đề xuất công nghệ và giải pháp kỹ thuật.</p><p>Môi trường làm việc năng động, định hướng chuyển đổi số và ứng dụng AI.</p><p>Các chế độ phúc lợi theo quy định của Công ty.</p>"
+      }
+    ],
+    "industries": [
+      "Textiles/Garments/Footwear"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144642",
+    "title": "Nhân Viên QC",
+    "company": "Công Ty TNHH Quicornac",
+    "company_normalized": "Công Ty TNHH Quicornac",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Gia Lai"
+    ],
+    "skills": [
+      "Công Nghệ Thực Phẩm",
+      "QC",
+      "Lấy Máu",
+      "Giám Sát Chất Lượng",
+      "Kiểm Soát Chất Lượng"
+    ],
+    "posted_date": "2026-12-22T09:50:41+07:00",
+    "url": "https://www.vietnamworks.com/nhan-vien-qc-1797907841619873285-2144642-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:33.704617",
+    "company_id": 380392,
+    "company_size": "100-499",
+    "job_level": "Fresher/Entry level",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương tháng 13 theo chính sách công ty.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Tham gia đầy đủ các chế độ bảo hiểm theo quy định pháp luật.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Thường xuyên được tham gia các chương trình đào tạo, phát triển kỹ năng.</p>"
+      },
+      {
+        "benefitId": 12,
+        "benefitIconName": "fa-coffee",
+        "benefitName": "Canteen",
+        "benefitNameVI": "Căn-tin",
+        "benefitValue": "<p>Cung cấp cơm theo ca làm việc và bồi dưỡng sữa cho ca đêm.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Hưởng các chế độ phúc lợi theo chính sách công ty: sinh nhật, cưới hỏi, tang chế, ốm đau…</p><p>Môi trường làm việc chuyên nghiệp, năng động, thân thiện và nhiều cơ hội phát triển.</p>"
+      }
+    ],
+    "industries": [
+      "FMCG"
+    ],
+    "num_recruits": 4,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144713",
+    "title": "QFS Assistant Manager",
+    "company": "Công Ty TNHH Olam Việt Nam",
+    "company_normalized": "Công Ty TNHH Olam Việt Nam",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Dong Nai"
+    ],
+    "skills": [
+      "Quality Control Management",
+      "Quality Assurance",
+      "Food Safety Management System",
+      "Quality System",
+      "Food Quality Control"
+    ],
+    "posted_date": "2026-12-22T10:45:23+07:00",
+    "url": "https://www.vietnamworks.com/qfs-assistant-manager-1797911123515603459-2144713-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:33.704641",
+    "company_id": 295217,
+    "company_size": "5,000-9,999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "On the job training with practical projects"
+      },
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "Laptop"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "Shuttle bus"
+      }
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 3 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2144422",
+    "title": "Chuyên Gia Nâng Cao Hiệu Quả Vận Hành và Quản Trị",
+    "company": "Techcombank",
+    "company_normalized": "Techcombank",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Tiếng Anh",
+      "Quản Lý Chất Lượng"
+    ],
+    "posted_date": "2026-12-21T17:43:15+07:00",
+    "url": "https://www.vietnamworks.com/chuyen-gia-nang-cao-hieu-qua-van-hanh-va-quan-tri-1797849795136520417-2144422-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:35.468278",
+    "company_id": 36019,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "Thu nhập hấp dẫn, được hưởng đầy đủ các chính sách phúc lợi theo quy định của Techcombank"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "- Được tham gia khóa đào tạo bài bản trước khi bắt đầu làm việc chính thức\r\n- Thường xuyên được tài trợ tham gia các khóa học nghiệp vụ chuyên nghiệp của Techcombank"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Làm việc trong môi trường năng động, chuyên nghiệp có nhiều cơ hội thăng tiến"
+      }
+    ],
+    "industries": [
+      "Banking"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 20 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2144706",
+    "title": "General Administrative Officer / Nhân viên văn phòng tổng hợp – Post-Audit Project Management And Monitoring Specialist/ Chuyên viên quản lý, theo dõi các dự án sau đánh giá",
+    "company": "Công Ty TNHH DQS Certification",
+    "company_normalized": "Công Ty TNHH DQS Certification",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Quality Management Systems",
+      "Compliance Management",
+      "ISO Management",
+      "Audit Report",
+      "Administration"
+    ],
+    "posted_date": "2026-12-22T10:58:43+07:00",
+    "url": "https://www.vietnamworks.com/general-administrative-officer-nhan-vien-van-phong-tong-hop-post-audit-project-management-and-monitoring-specialist-chuyen-vien-quan-ly-theo-doi-cac-du-an-sau-danh-gia-1797911923740832428-2144706-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:35.468296",
+    "company_id": 249189,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Full welfare benefits compliant with the current regulations of the Company and applicable labor laws, including social insurance, health insurance, and other statutory entitlements.</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Comprehensive maternity benefits in accordance with company policy and legal requirements to support female employees during pregnancy and childbirth.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Opportunities for continuous professional development and training aimed at advancing your career to become a certified professional Auditor.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Work in a professional, friendly, and modern environment that fosters creativity and innovation.</p><p>Competitive and fair compensation package reflecting your experience and qualifications.</p><p>Special allowances and benefits on occasions such as birthdays, funerals, weddings, and other significant events.</p>"
+      }
+    ],
+    "industries": [
+      "Accounting/Auditing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144708",
+    "title": "Lab Technician",
+    "company": "CÔNG TY TNHH KIỂM ĐỊNH & CHỨNG NHẬN DEKRA VIỆT NAM",
+    "company_normalized": "CÔNG TY TNHH KIỂM ĐỊNH & CHỨNG NHẬN DEKRA VIỆT NAM",
+    "salary": {
+      "type": "range",
+      "min": 18000000.0,
+      "max": 20000000.0,
+      "currency": "VND",
+      "text": "18tr-20tr ₫/tháng"
+    },
+    "cities": [
+      "Hai Phong"
+    ],
+    "skills": [
+      "Laboratory Testing",
+      "Key Operating Procedures",
+      "Iso 9001",
+      "iso 17025",
+      "Attention to Detail"
+    ],
+    "posted_date": "2026-12-22T10:31:27+07:00",
+    "url": "https://www.vietnamworks.com/lab-technician-1797910287081349507-2144708-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:35.468319",
+    "company_id": 425893,
+    "company_size": "25-99",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>13th pay+performance bonus</p>"
+      }
+    ],
+    "industries": [
+      "Electrical/Electronics"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "18tr-20tr ₫/tháng",
+    "posted_text": "Đăng 3 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2144693",
+    "title": "Chỉ Huy Trưởng Cơ Điện Lạnh (MEP Site Manager)",
+    "company": "Công Ty Cổ Phần Công Nghiệp LME",
+    "company_normalized": "Công Ty Cổ Phần Công Nghiệp LME",
+    "salary": {
+      "type": "range",
+      "min": 25000000.0,
+      "max": 35000000.0,
+      "currency": "VND",
+      "text": "25tr-35tr ₫/tháng"
+    },
+    "cities": [
+      "Thai Nguyen"
+    ],
+    "skills": [
+      "Thi Công Hệ Thống MEP",
+      "MEP Site Management",
+      "Quản Lý Chất Lượng Xây Dựng",
+      "Nghiệm Thu Công Trình",
+      "Giám Sát Thi Công"
+    ],
+    "posted_date": "2026-12-22T11:59:39+07:00",
+    "url": "https://www.vietnamworks.com/chi-huy-truong-co-dien-lanh-mep-site-manager-1797915579821173325-2144693-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:35.468339",
+    "company_id": 261942,
+    "company_size": "25-99",
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Thưởng theo tiến độ và hiệu quả dự án.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Đầy đủ chế độ BHXH, BHYT, BHTN theo luật định; bảo hiểm tai nạn 24/7.</p>"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "<p>Hỗ trợ chi phí đi lại nếu làm việc xa nhà.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Phụ cấp công trường; hỗ trợ chi phí ăn ở nếu làm việc xa nhà.</p><p>Môi trường làm việc chuyên nghiệp, quy mô dự án lớn; có cơ hội phát triển lên vị trí Giám đốc Dự án MEP.</p>"
+      }
+    ],
+    "industries": [
+      "Construction Engineering/Infrastructure"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "25tr-35tr ₫/tháng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144700",
+    "title": "Senior Supervisor, C&S And Architecture",
+    "company": "Ezlandvietnam",
+    "company_normalized": "Ezlandvietnam",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Construction Management",
+      "Construction Quality Management",
+      "MS Project",
+      "EHS Management",
+      "Shop Drawing"
+    ],
+    "posted_date": "2026-12-22T11:07:22+07:00",
+    "url": "https://www.vietnamworks.com/senior-supervisor-c-s-and-architecture-1797912785825297407-2144700-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:37.047416",
+    "company_id": 227412,
+    "company_size": "100-499",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Attractive salary and performance bonus</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Full social insurance coverage</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Professional training and mentorship.</p>"
+      },
+      {
+        "benefitId": 7,
+        "benefitIconName": "fa-laptop",
+        "benefitName": "Laptop",
+        "benefitNameVI": "Máy tính xách tay",
+        "benefitValue": "<p>Company laptop provided</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Company trips</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>100% salary during probation</p>"
+      }
+    ],
+    "industries": [
+      "Real Estate/Rental/Leasing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144645",
+    "title": "KẾ TOÁN TỔNG HỢP – SPA",
+    "company": "Công ty TNHH Tamya",
+    "company_normalized": "Công ty TNHH Tamya",
+    "salary": {
+      "type": "range",
+      "min": 12000000.0,
+      "max": 14000000.0,
+      "currency": "VND",
+      "text": "12tr-14tr ₫/tháng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Kiểm Soát Doanh Thu",
+      "Kiểm Soát Công Nợ",
+      "Google Sheets",
+      "Kế Toán Tổng Hợp",
+      "Thuế"
+    ],
+    "posted_date": "2026-12-22T09:37:08+07:00",
+    "url": "https://www.vietnamworks.com/ke-toan-tong-hop-spa-1797907028421092558-2144645-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:38.701217",
+    "company_id": 411774,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Có cơ hội phát triển và nâng cao nghiệp vụ kế toán.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Môi trường làm việc ổn định, chuyên nghiệp.</p><p>Được hưởng đầy đủ chế độ theo quy định của Công ty.</p>"
+      }
+    ],
+    "industries": [
+      "Medical Services/Healthcare"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "12tr-14tr ₫/tháng",
+    "posted_text": "Cập nhật hôm nay"
+  },
+  {
+    "job_id": "vietnamworks:2144618",
+    "title": "IT Support Engineer (Greenfield EU factory)",
+    "company": "Navigos Search's Client",
+    "company_normalized": "Navigos Search's Client",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Bac Ninh",
+      "Ha Noi"
+    ],
+    "skills": [
+      "Windows Operating Systems",
+      "Network Administration",
+      "Computer Hardware Troubleshooting",
+      "It Support",
+      "English"
+    ],
+    "posted_date": "2026-12-21T18:21:22+07:00",
+    "url": "https://www.vietnamworks.com/it-support-engineer-greenfield-eu-factory-2144618-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:17:55.116447",
+    "company_id": 192082,
+    "company_size": "500-999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "13th monthly salary, Performance Bonus"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Professional FDI working environment"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 19 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2133113",
+    "title": "Nhân Viên Lập Trình PLC",
+    "company": "CÔNG TY TRÁCH NHIỆM HỮU HẠN TOP ENGINEERING VINA",
+    "company_normalized": "CÔNG TY TRÁCH NHIỆM HỮU HẠN TOP ENGINEERING VINA",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Hai Phong"
+    ],
+    "skills": [
+      "Lập Trình PLC",
+      "Tự Động Hóa",
+      "Điện Tử",
+      "Lập Trình Tự Động PLC",
+      "GX Works"
+    ],
+    "posted_date": "2026-12-21T16:09:20+07:00",
+    "url": "https://www.vietnamworks.com/nhan-vien-lap-trinh-plc-1797843539585758307-2133113-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-22T07:18:08.518165",
+    "company_id": 337547,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương : thỏa thuận (cạnh tranh) + Lương tháng 13.</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Được hưởng đầy đủ chế độ phúc lợi của Công ty và theo quy định của Luật lao động, bao gồm: chế độ bảo hiểm, thưởng các dịp lễ tết, chế độ tăng lương hằng năm, hoạt động team building, hỗ trợ ăn trưa …</p><p><br></p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Cơ hội phát triển nghề nghiệp ở cấp độ Công ty và Tập đoàn. </p><p>Môi trường làm việc trẻ trung, năng động, thân thiện</p>"
+      }
+    ],
+    "industries": [
+      "Electrical/Electronics"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng lại 22 giờ trước"
+  }
+]
