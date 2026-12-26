@@ -1,0 +1,479 @@
+[
+  {
+    "job_id": "vietnamworks:2146123",
+    "title": "Physical Design Engineer (HCM/HN - Attractive Salary)",
+    "company": "HCL Vietnam Company Limited",
+    "company_normalized": "HCL Vietnam",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh",
+      "Ha Noi"
+    ],
+    "skills": [
+      "Static Timing Analysis",
+      "Rtl/Netlist To Gdsii",
+      "Route Planning",
+      "Floorplan",
+      "Analytical Skills"
+    ],
+    "posted_date": "2026-12-25T17:03:31+07:00",
+    "url": "https://www.vietnamworks.com/physical-design-engineer-hcm-hn-attractive-salary-1798193011940267709-2146123-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:57:30.058960",
+    "company_id": 320733,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Social insurances plan based on full salary + 13th month salary + Performance bonus</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Free medical insurances for employees and their family</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>18 paid leaves per year + Meal allowances</p>"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 20 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2146122",
+    "title": "Robotic Process Automation Devops Engineer - Good English",
+    "company": "Công Ty TNHH Amphenol Highspeed IO Technology Việt Nam",
+    "company_normalized": "Công Ty TNHH Amphenol Highspeed IO Technology Việt Nam",
+    "salary": {
+      "type": "range",
+      "min": 1500.0,
+      "max": 2500.0,
+      "currency": "USD",
+      "text": "$ 1,500-2,500 /tháng"
+    },
+    "cities": [
+      "Bac Ninh"
+    ],
+    "skills": [
+      "Robotics",
+      "RPA Development",
+      "API Management"
+    ],
+    "posted_date": "2026-12-25T17:00:25+07:00",
+    "url": "https://www.vietnamworks.com/robotic-process-automation-devops-engineer-good-english-1798192825074980576-2146122-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:57:51.303345",
+    "company_id": 410575,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>13th Month salary; Annual KPI bonus</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>12 days annual leave</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Business trip to China, USA base on position and business</p>"
+      }
+    ],
+    "industries": [
+      "Automatic"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "$ 1,500-2,500 /tháng",
+    "posted_text": "Đăng 20 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2146125",
+    "title": "QA Manager (Apparel Industry) - Thanh Hóa",
+    "company": "TP INC - Hanoi Business Center",
+    "company_normalized": "TP INC - Hanoi Business Center",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Thanh Hoa"
+    ],
+    "skills": [
+      "QA",
+      "Garment",
+      "Kiểm Soát Chất Lượng",
+      "May Mặc",
+      "Dệt May"
+    ],
+    "posted_date": "2026-12-25T17:30:39+07:00",
+    "url": "https://www.vietnamworks.com/qa-manager-apparel-industry-thanh-hoa-1798195119304352931-2146125-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:58:06.666033",
+    "company_id": 196905,
+    "company_size": "10,000-19,999",
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Good career path development. Competitive &amp; attractive salary based on candidates qualifications.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Opportunity to work for one of biggest apparel vendors over the world.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>12 annual leave days, public holidays according to Vietnamese Labor Law.</p>"
+      }
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 20 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2132819",
+    "title": "Trưởng Nhóm Quản Trị Dữ Liệu (Data Governance Lead)",
+    "company": "Công ty TNHH Một thành viên Ứng dụng Kỹ thuật và Sản xuất (TECAPRO)",
+    "company_normalized": "Công ty TNHH Một thành viên Ứng dụng Kỹ thuật và Sản xuất (TECAPRO)",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Ab Initio Metadata Hub",
+      "Data Management",
+      "Data Quality Assessment",
+      "Meeting Facilitation",
+      "Sql"
+    ],
+    "posted_date": "2026-12-25T17:01:33+07:00",
+    "url": "https://www.vietnamworks.com/truong-nhom-quan-tri-du-lieu-data-governance-lead-2132819-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:58:21.778541",
+    "company_id": 414995,
+    "company_size": "500-999",
+    "job_level": "Manager",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương tháng 13 và thưởng Tết từ 01 đến 03 tháng lương, tùy kết quả công việc, mức độ đóng góp của cá nhân và kết quả kinh doanh của Trung tâm. Thưởng 30/4, 02/9 và Tết Dương lịch theo quy định của Công ty và Trung tâm. Thưởng theo dự án</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "Đóng đầy đủ BHXH, BHYT, BHTN theo quy định của pháp luật.\nKhám sức khỏe định kỳ hằng năm."
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "Nghỉ phép 12 ngày/năm và nghỉ lễ, Tết theo quy định của pháp luật."
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "Đào tạo nội bộ, sinh hoạt chuyên môn và chia sẻ kiến thức.\nĐược đào tạo, cấp chứng chỉ Ab Initio và CDMP."
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "Tiền nghỉ mát; nghỉ mát hằng năm và Company trip."
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "Tham gia team building, Year End Party và các sự kiện, hoạt động nội bộ của Tecapro."
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "Được dùng công cụ AI hỗ trợ công việc (AI code assistant, AI productivity tools) theo định hướng của Trung tâm.\nTham gia các dự án lớn trong lĩnh vực chính phủ, tài chính - ngân hàng, dữ liệu lớn và trí tuệ nhân tạo."
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng lại 20 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2132807",
+    "title": "Kỹ Sư Dữ Liệu Cao Cấp  (Senior Data Engineer)",
+    "company": "Công ty TNHH Một thành viên Ứng dụng Kỹ thuật và Sản xuất (TECAPRO)",
+    "company_normalized": "Công ty TNHH Một thành viên Ứng dụng Kỹ thuật và Sản xuất (TECAPRO)",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "Data Modeling",
+      "ETL",
+      "Dimensional Data Modelling",
+      "SQL Server",
+      "Sql"
+    ],
+    "posted_date": "2026-12-25T17:01:47+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-du-lieu-cao-cap-senior-data-engineer-1798191058886260079-2132807-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:58:24.167433",
+    "company_id": 414995,
+    "company_size": "500-999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương tháng 13 và thưởng Tết từ 01 đến 03 tháng lương, tùy kết quả công việc, mức độ đóng góp của cá nhân và kết quả kinh doanh của Trung tâm. Thưởng 30/4, 02/9 và Tết Dương lịch theo quy định của Công ty và Trung tâm. Thưởng theo dự án</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Đóng đầy đủ BHXH, BHYT, BHTN theo quy định của pháp luật.</p><p>Khám sức khỏe định kỳ hằng năm.</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>Nghỉ phép 12 ngày/năm và nghỉ lễ, Tết theo quy định của pháp luật.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Đào tạo nội bộ, sinh hoạt chuyên môn và chia sẻ kiến thức; được đào tạo Ab Initio.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Có tiền nghỉ mát; tham gia nghỉ mát hằng năm và company trip.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Tham gia team building, Year End Party và các sự kiện, hoạt động nội bộ của Tecapro.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Lương thỏa thuận theo năng lực và kinh nghiệm thực tế.</p><p>Được sử dụng công cụ AI hỗ trợ công việc như AI code assistant và AI productivity tools theo định hướng của Trung tâm.</p>"
+      }
+    ],
+    "industries": [
+      "IT Software/SaaS"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng lại 20 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2145946",
+    "title": "Kỹ Sư Lập Trình .NET (Biết Tiếng Trung) - Thu Nhập $1000 - $2000",
+    "company": "CÔNG TY TNHH SOONEST EXPRESS (VIETNAM)",
+    "company_normalized": "CÔNG TY TNHH SOONEST EXPRESS (VIETNAM)",
+    "salary": {
+      "type": "range",
+      "min": 1000.0,
+      "max": 2000.0,
+      "currency": "USD",
+      "text": "$ 1,000-2,000 /tháng"
+    },
+    "cities": [
+      "Ha Noi"
+    ],
+    "skills": [
+      "C#",
+      "Tiếng Trung Giao Tiếp",
+      ".Net",
+      "Jquery",
+      ".NET Core"
+    ],
+    "posted_date": "2026-12-25T14:15:10+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-lap-trinh-net-biet-tieng-trung-thu-nhap-1000-2000-1798182910349221315-2145946-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:58:36.973404",
+    "company_id": 400286,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương: 1000 - 2000 USD</p><p>Lương tháng 13</p><p>Thưởng lễ</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Đóng BHXH hàng tháng</p><p>đóng BHXH trong thời gian thử việc</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "<p>12 ngày nghỉ phép hàng năm</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Nhận 100% lương cứng trong thời gian thử việc</p><p>Làm việc trong môi trường global, năng động và chuyên nghiệp.</p>"
+      }
+    ],
+    "industries": [
+      "Others"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "$ 1,000-2,000 /tháng",
+    "posted_text": "Đăng 23 giờ trước"
+  },
+  {
+    "job_id": "vietnamworks:2146149",
+    "title": "Kỹ Sư Thiết Kế Điện",
+    "company": "CÔNG TY CỔ PHẦN CÔNG NGHỆ POLYTEC",
+    "company_normalized": "CÔNG TY CỔ PHẦN CÔNG NGHỆ POLYTEC",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Ho Chi Minh"
+    ],
+    "skills": [
+      "Thiết Kế Điện Autocad",
+      "Thiết Kế Hệ Thống Điện",
+      "Lập Trình",
+      "Giao tiếp",
+      "Lập Trình Plc"
+    ],
+    "posted_date": "2026-12-25T17:27:46+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-thiet-ke-dien-1798194466201698615-2146149-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2026-12-26T06:58:36.973415",
+    "company_id": 404549,
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Lương tháng 13, thưởng theo kết quả kinh doanh &amp; dự án.</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Tham gia BHXH đầy đủ theo quy định Nhà nước.</p><p>Khám sức khỏe định kỳ hàng năm.</p>"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Đào tạo kỹ năng mềm, tư duy, phương pháp làm việc.</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "<p>Chi phí công tác theo quy định công ty.</p>"
+      },
+      {
+        "benefitId": 10,
+        "benefitIconName": "fa-glass",
+        "benefitName": "Team Activities",
+        "benefitNameVI": "Hoạt động nhóm",
+        "benefitValue": "<p>Team building, hoạt động tập thể hàng năm.</p>"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Lương thỏa thuận theo năng lực, xét tăng lương 1 lần/năm.</p><p>Phúc lợi cưới hỏi.</p><p>Lộ trình thăng tiến rõ ràng theo năng lực &amp; thành tích.</p>"
+      }
+    ],
+    "industries": [
+      "Mechanic/Machinery/Industrial Equipment"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Đăng 20 giờ trước"
+  }
+]
