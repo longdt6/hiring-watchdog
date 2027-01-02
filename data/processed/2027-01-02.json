@@ -1,0 +1,94 @@
+[
+  {
+    "job_id": "vietnamworks:2149075",
+    "title": "Kỹ Sư Thiết Kế Máy (Engineer, Automation Machine Design)",
+    "company": "Molex Vietnam Co., Ltd.",
+    "company_normalized": "Molex Vietnam Co., Ltd.",
+    "salary": {
+      "type": "hidden",
+      "text": "Thương lượng"
+    },
+    "cities": [
+      "Hung Yen",
+      "Ha Noi",
+      "Hai Duong"
+    ],
+    "skills": [
+      "Nx",
+      "Thiết Kế Máy",
+      "Automation Machine Engineering",
+      "English"
+    ],
+    "posted_date": "2027-01-02T13:59:24+07:00",
+    "url": "https://www.vietnamworks.com/ky-su-thiet-ke-may-engineer-automation-machine-design-2149075-jv",
+    "source": "vietnamworks",
+    "crawled_at": "2027-01-02T07:27:50.402353",
+    "company_id": 31784,
+    "company_size": "5,000-9,999",
+    "job_level": "Experienced (non-manager)",
+    "benefits": [
+      {
+        "benefitId": 1,
+        "benefitIconName": "fa-dollar",
+        "benefitName": "Bonus",
+        "benefitNameVI": "Thưởng",
+        "benefitValue": "<p>Tổng thu nhập dựa trên tổng mức độ đóng góp (bao gồm: lương cơ bản, phụ cấp, thêm giờ, lương tháng 13, thưởng gắn bó (~tháng 14), thưởng hiệu suất và thưởng đặc biệt, thưởng thâm niên)</p>"
+      },
+      {
+        "benefitId": 2,
+        "benefitIconName": "fa-user-md",
+        "benefitName": "Healthcare Plan",
+        "benefitNameVI": "Chăm sóc sức khoẻ",
+        "benefitValue": "<p>Đóng bảo hiểm trên tổng lương / Thử việc nhận đủ 100% lương </p><p>Được đóng bảo hiểm luôn từ tháng đầu tiên </p><p>Bảo hiểm an toàn lao động 24/7 ngay khi nhận việc </p><p>Bảo hiểm sức khỏe cao cấp của AON ngay sau 2 tháng</p>"
+      },
+      {
+        "benefitId": 3,
+        "benefitIconName": "fa-file-image-o",
+        "benefitName": "Paid Leave",
+        "benefitNameVI": "Nghỉ phép có lương",
+        "benefitValue": "Nghỉ hầu hết các thứ 7"
+      },
+      {
+        "benefitId": 4,
+        "benefitIconName": "fa-graduation-cap",
+        "benefitName": "Training",
+        "benefitNameVI": "Đào tạo",
+        "benefitValue": "<p>Cơ hội được được đào tạo/ làm việc toàn cầu</p>"
+      },
+      {
+        "benefitId": 9,
+        "benefitIconName": "fa-plane",
+        "benefitName": "Travel Opportunities",
+        "benefitNameVI": "Cơ hội du lịch",
+        "benefitValue": "Du lịch hàng năm"
+      },
+      {
+        "benefitId": 11,
+        "benefitIconName": "fa-cab",
+        "benefitName": "Transportation",
+        "benefitNameVI": "Xe đưa đón",
+        "benefitValue": "Xe đưa đón"
+      },
+      {
+        "benefitId": 12,
+        "benefitIconName": "fa-coffee",
+        "benefitName": "Canteen",
+        "benefitNameVI": "Căn-tin",
+        "benefitValue": "Nhà ăn tiện nghi - bữa ăn chất lượng hàng ngày"
+      },
+      {
+        "benefitId": 15,
+        "benefitIconName": "fa-check-square-o",
+        "benefitName": "Others",
+        "benefitNameVI": "Khác",
+        "benefitValue": "<p>Nhà máy mới, cơ hội phát triển rộng mở </p><p>Công ty Mỹ, môi trường làm việc hiện đại chuyên nghiệp Văn hóa PBM khuyến khích sự hợp tác và tạo cơ hội để mỗi cá nhân trở thành phiên bản tốt nhất của chính mình</p>"
+      }
+    ],
+    "industries": [
+      "Manufacturing"
+    ],
+    "num_recruits": 1,
+    "salary_raw": "Thương lượng",
+    "posted_text": "Cập nhật hôm nay"
+  }
+]
